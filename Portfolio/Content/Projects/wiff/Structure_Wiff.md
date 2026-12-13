@@ -23,13 +23,13 @@ content:
     alt: Wiff perfume bottles arranged in a soft-focus studio scene
     display: landscape
     captionPosition: bottom
-    captionLabel: 01 –
     caption: >-
-      Wiff is a fragrance collection inspired by internet aesthetics such as
-      cottagecore, dark academia, and Y2K. The communities around these styles
-      use images to imagine places and periods they may never have known. By
-      translating those images into scent, Wiff gives fleeting online
-      identities a form that can be experienced away from the screen.
+      Wiff is a fragrance collection drawn from internet aesthetics such as
+      cottagecore, dark academia and Y2K. Each scent is named for a year tied
+      to its world, from 1663 to 2000, giving an online identity a form that
+      exists away from the screen. Color, imagery and motion change with every
+      fragrance, while the packaging and website share one structure: an
+      ingredient list, a haiku and a moodboard.
   - type: image
     src: ./Images/fp19yBI02UNNxYuNRvGzmyxO4o.jpg
     aspectRatio: Default
@@ -56,27 +56,12 @@ content:
     aspectRatio: Default
     alt: Wiff fragrance campaign motion sequence
     display: wide
-    captionLabel: 02 –
-    caption: >-
-      Each fragrance is named for a year associated with the world it evokes.
-      For cottagecore, 1663 suggests an imagined rural past, while 2000
-      recalls Y2K’s fascination with the future at the turn of the millennium.
-      The dates situate each scent within an imagined era, which can be
-      revisited through the memories and associations a scent brings up.
   - type: image
     src: ./Images/VO3yyfhXO0GXigphchuuuB3u4.jpg
     aspectRatio: Default
     alt: Wiff fragrance collection in a studio setting
     display: landscape
     captionPosition: bottom
-    captionLabel: 03 –
-    caption: >-
-      Variation is part of Wiff’s visual identity. Colors, imagery, and motion
-      shift from one scent to the next, while the packaging and website follow
-      a shared structure. In both formats, an ingredient list appears
-      alongside a haiku and a moodboard, giving the collection room to take on
-      different aesthetics and visitors a familiar way to explore each
-      fragrance.
   - type: image
     src: ./Images/b9sXFprrVgzIIM9PbBuOj87S8.jpg
     aspectRatio: Default

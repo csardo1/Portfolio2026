@@ -25,14 +25,12 @@ content:
     display: landscape
     id: 00f8ea8e-ec63-4615-8bdd-a4e3d1cfdc32
   - type: caption
-    label: 01 –
     text: >-
-      The Copenhagen Light Festival brings light-based installations into
-      public spaces across the city, changing how people see familiar streets
-      and buildings. The 2025 identity translates that experience into bold
-      colors and angular forms. Its icon changes shape in motion, echoing the
-      way light can alter the appearance of a place as an installation
-      unfolds.
+      The Copenhagen Light Festival places light installations in public
+      spaces, changing how familiar streets and buildings are seen. The 2025
+      identity translates that shift into saturated color and angular forms.
+      Its icon changes shape in motion, the way a place changes as an
+      installation unfolds.
     id: 2c87a6ac-a396-4773-9833-31668130af5b
   - type: video
     src: ./Images/tJueHZO1rDj7mU6poK6KTmOlU.mp4

@@ -24,13 +24,14 @@ content:
     alt: Collage of Danish landscapes, architecture, and rock formations
     display: landscape
     captionPosition: bottom
-    captionLabel: 01 –
     caption: >-
-      I began photographing Denmark while studying in Køge in spring 2024. In
-      Hans Christian Andersen’s Under the Willow Tree, a boy leaves that same
-      town to see the world. Dannebog pairs the story with photographs from my
-      time there, setting his departure alongside my experience of arriving. I
-      dedicated the book to the Kristensens, who welcomed me to Denmark.
+      A book pairing photographs from living in Køge, Denmark, in 2024 with
+      Hans Christian Andersen’s Under the Willow Tree, in which a boy leaves
+      the same town to see the world. The title, Dannebog, joins bog, Danish
+      for book, with Dannebrog, the national flag. A red cloth binding and
+      horizontal accordion echo the flag’s proportions, with English in black
+      on one side and Danish in red on the other. Dedicated to the
+      Kristensens, who welcomed me to Denmark.
   - type: video
     src: ./Images/P9ByfdO3FACXRdKYobveFIhxA.mp4
     aspectRatio: Default
@@ -42,14 +43,6 @@ content:
     alt: English and Danish versions of the same spread, printed in black and red
     display: wide
     captionPosition: bottom
-    captionLabel: 02 –
-    caption: >-
-      The title Dannebog combines bog, the Danish word for book, with a
-      reference to Dannebrog, the national flag. The red cloth binding and
-      horizontal accordion echo the flag’s proportions, with English printed
-      in black on one side and Danish in red on the other. Vertical page
-      numbers interrupt the flow, recalling how it felt to find my bearings in
-      a new country.
   - type: image
     src: ./Images/BookCover.webp
     aspectRatio: Default
@@ -61,13 +54,6 @@ content:
     alt: A date and location printed on a photograph of a rocky Danish coastline
     display: landscape
     captionPosition: bottom
-    captionLabel: 03 –
-    caption: >-
-      The photographs follow my travels through Denmark, from its architecture
-      and landscapes to scenes of everyday life. By setting each date and
-      location within the photograph, I gave the images a chronology that
-      readers can follow as the book unfolds. The photographs trace my journey
-      through places that also belong to the world of Andersen’s story.
   - type: image
     src: ./Images/Spread.webp
     aspectRatio: Default

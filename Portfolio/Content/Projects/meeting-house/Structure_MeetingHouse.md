@@ -33,14 +33,13 @@ content:
       quilt
     id: 849b7c05-1870-4f78-b352-7047225a5cd5
   - type: caption
-    label: 01 –
     text: >-
-      Meeting House is a visual identity for a platform that presents
-      contemporary products alongside resources on Shaker design. The project
-      draws on the Shakers’ belief that careful work was part of religious
-      life, a principle visible in the simplicity and durability of their
-      everyday objects. That relationship between belief and practice guides
-      the identity.
+      Meeting House presents contemporary goods alongside resources on Shaker
+      design, a tradition in which careful work was part of religious life.
+      The identity draws on two historical crafts: an eight-pointed quilt star
+      becomes a repeatable pattern, and the columns and margin notes of old
+      Bible pages set the grid. A newspaper and website pair the catalog with
+      stories of the artists carrying the tradition forward.
     id: 0031762b-f46f-46c5-9e76-dde044e5463d
   - type: image
     src: ./Images/Logo.webp
@@ -61,15 +60,6 @@ content:
     placement: right
     syncGroup: b72dbeef-7334-40d0-87ec-4d2c03f18062
     id: 6427acb6-01d8-4669-83e8-34a6a9221d98
-  - type: caption
-    label: 02 –
-    text: >-
-      The identity draws on two forms of historical craft. An eight-pointed
-      quilt star becomes a repeatable arrangement of triangles and a circle,
-      while the columns and marginal notes of historic Bible pages provide a
-      grid for type and images. Together, the pattern and grid connect the
-      visual language of Meeting House to the quilt and the printed page.
-    id: be0552d6-fb15-4ffc-a42d-a475a8b5eca1
   - type: image
     src: ./Images/Sunlit-Chair-with-Quilted-Newspapers-af11861b.png
     alt: >-
@@ -92,15 +82,6 @@ content:
       Meeting House website walkthrough opening with a photograph of a Shaker
       meeting house
     id: 11f72074-a2fa-4126-9eb6-9a118b683f7e
-  - type: caption
-    label: 03 –
-    text: >-
-      The newspaper pairs a catalog of contemporary goods with stories about
-      artists, events, and exhibitions that carry on Shaker traditions.
-      Placing those stories alongside the catalog connects the objects to the
-      practices that inspired them. The website follows the same structure,
-      allowing readers to move between the goods and their cultural context.
-    id: 61b7b986-89e6-4e94-a8ae-32d52b2e2546
   - type: video
     src: ./Images/MovingPoster1.mp4
     aspectRatio: '3:4'

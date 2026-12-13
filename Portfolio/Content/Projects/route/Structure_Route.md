@@ -24,14 +24,12 @@ content:
     display: wide
     id: d379e86a-b096-4478-94be-02ecb9c742a1
   - type: caption
-    label: 01 –
     text: >-
       Route is a year-round market hall and distribution network that connects
-      growers with customers. Its visual identity draws on the symmetry and
-      ornament of Pennsylvania Dutch prints, using these forms to connect the
-      market with the region’s farming traditions. Warm colors carry the
-      patterns across seed packets, printed materials, and the delivery
-      vehicle.
+      growers with customers. The identity borrows the symmetry and ornament
+      of Pennsylvania Dutch prints, tying the market to the region’s farming
+      traditions. Warm colors carry the patterns from seed packets and printed
+      matter to the delivery vehicle.
     id: 8c0bb52a-ad55-406d-a48d-d81852bb49e6
   - type: video
     src: ./Images/Mks8olGAGjBwLO4295rvdrJbCU.mp4

@@ -33,14 +33,13 @@ content:
       quilt
     id: f76b4033-7845-406c-8e05-8bb6591f02af
   - type: caption
-    label: 01 –
     text: >-
-      Meeting House is a visual identity for a platform that presents
-      contemporary products alongside resources on Shaker design. The project
-      draws on the Shakers’ belief that careful work was part of religious
-      life, a principle visible in the simplicity and durability of their
-      everyday objects. That relationship between belief and practice guides
-      the identity.
+      Meeting House presents contemporary goods alongside resources on Shaker
+      design, a tradition in which careful work was part of religious life.
+      The identity draws on two historical crafts: an eight-pointed quilt star
+      becomes a repeatable pattern, and the columns and margin notes of old
+      Bible pages set the grid. A newspaper and website pair the catalog with
+      stories of the artists carrying the tradition forward.
     id: c9e20c26-0f5e-4d34-a3e4-4d1afc5bfdd2
   - type: image
     src: ./Images/Logo.webp
@@ -61,15 +60,6 @@ content:
     placement: right
     syncGroup: 6b9a7df8-a556-437c-a5e4-3fbb9c135cbd
     id: 1b7b22f9-1d6a-4781-958b-40565c1df185
-  - type: caption
-    label: 02 –
-    text: >-
-      The identity draws on two forms of historical craft. An eight-pointed
-      quilt star becomes a repeatable arrangement of triangles and a circle,
-      while the columns and marginal notes of historic Bible pages provide a
-      grid for type and images. Together, the pattern and grid connect the
-      visual language of Meeting House to the quilt and the printed page.
-    id: cc2c7630-9ef6-454f-ba96-2e2459653191
   - type: video
     src: ./Images/OTaMp0if0Gdst6jooTyhvB42V7I.mp4
     aspectRatio: '16:9'
@@ -92,15 +82,6 @@ content:
     aspectRatio: Default
     placement: full
     id: f251c1bf-9e2b-41b0-84d9-d0eb24c8c3cf
-  - type: caption
-    label: 03 –
-    text: >-
-      The newspaper pairs a catalog of contemporary goods with stories about
-      artists, events, and exhibitions that carry on Shaker traditions.
-      Placing those stories alongside the catalog connects the objects to the
-      practices that inspired them. The website follows the same structure,
-      allowing readers to move between the goods and their cultural context.
-    id: 348efd14-2c6f-47ff-97e3-0cf1b93907c7
   - type: image
     src: ./Images/Posters-21587ed7.png
     alt: ''

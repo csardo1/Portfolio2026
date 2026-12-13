@@ -24,13 +24,12 @@ content:
     display: square
     id: 2846838a-4c0b-434b-9e9d-902079775acd
   - type: caption
-    label: 01 –
     text: >-
-      Zoohaven is a proposed identity for Copenhagen Zoo that reflects its
-      growing focus on research and conservation. The new name combines haven,
-      the Danish word for garden, with the English word zoo. The combination
-      gives international visitors a familiar point of reference and keeps the
-      name tied to Copenhagen, where the zoo first opened in 1859.
+      A proposed identity for Copenhagen Zoo that reflects its growing focus
+      on research and conservation. The name joins haven, Danish for garden,
+      with the English zoo. It gives international visitors a familiar
+      reference while keeping the name tied to the city where the zoo opened
+      in 1859.
     id: df42cd75-5fdb-4e39-a915-686a2dcc8078
   - type: image
     src: ./Images/aHiZ5dskZr2bRIW7Ix38958ZZsg.jpeg

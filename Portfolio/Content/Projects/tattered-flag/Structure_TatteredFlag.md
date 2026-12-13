@@ -24,14 +24,12 @@ content:
     display: portrait
     id: 5110a146-6f93-46f1-87dd-49bd7fe1a4f6
   - type: caption
-    label: 01 –
     text: >-
-      Tattered Flag is a visual identity study for No Existe un Mundo
-      Poshuracán, the Whitney exhibition on Puerto Rican art after Hurricane
-      Maria. The distorted lettering recalls waves and torn fabric, while the
-      palette pairs a dark blue associated with the federal government’s
-      inadequate response with Azul Celeste, the sky blue of the original
-      Puerto Rican flag.
+      An identity study for No Existe un Mundo Poshuracán, the Whitney’s
+      exhibition of Puerto Rican art after Hurricane Maria. The distorted
+      lettering recalls waves and torn fabric. A dark blue, standing for the
+      federal government’s inadequate response, is paired with Azul Celeste,
+      the sky blue of the original Puerto Rican flag.
     id: 4c86c608-a44d-421f-9a02-6a6185c505b1
   - type: image
     src: ./Images/RPPrFEvFDiW8ybwSGAyTdM4Y0N4.jpeg
